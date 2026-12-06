@@ -1,92 +1,98 @@
-<h1 align="center">Trevor Cohen</h1>
+<!--
+  Trevor Cohen — GitHub profile README
+  Keep this profile focused on public work. Private projects are intentionally not listed.
+-->
 
-<p align="center">
-  <strong>Software Engineer | Full-Stack Developer | Problem Solver</strong><br/>
-  Building scalable web & mobile applications with modern technologies.
+<div align="center">
+
+# Hi, I'm Trevor Cohen 👋
+
+### Full-Stack Developer · Mobile App Developer · Software Engineer
+
+I build practical web and mobile products, explore AI-powered experiences, and enjoy turning complex ideas into reliable software.
+
+<p>
+  <a href="https://www.linkedin.com/in/trevor-cohen-526462343"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:mutemacohen@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/Trevorcohen16?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories"></a>
 </p>
 
-
-
----
-
-## 🚀 About Me
-
-I am an aspiring **Software Engineer** focused on building scalable, production-ready applications.
-
-I specialize in modern full-stack development using **Next.js, TypeScript, FastAPI, and PostgreSQL**, with strong experience in cross-platform mobile development.
-
-I enjoy solving real-world problems, designing clean architectures, and writing maintainable, efficient code.
+</div>
 
 ---
 
-## 🧠 Engineering Focus
+## 👨‍💻 About Me
 
-- ⚡ Scalable Web Applications (SSR, API Design, DB Architecture)
-- 📱 Cross-Platform Mobile Apps
-- 🔐 Authentication & Role-Based Systems
-- 🏗 Clean Architecture & Modular Codebases
-- 🚀 Performance Optimization & Deployment Pipelines
-- UX and UI design
+I'm a software developer interested in building useful, maintainable applications from the interface to the database.
 
----
+- 🧩 Developing full-stack web applications and REST APIs.
+- 📱 Exploring cross-platform mobile development with React Native and Expo.
+- 🗄️ Working with relational databases, authentication, and backend services.
+- 🤖 Interested in practical AI integrations and intelligent user experiences.
+- 🎨 Focused on clean UI, responsive design, accessibility, and usability.
+- 🌱 Always learning, experimenting, and improving through hands-on projects.
 
-## 🛠 Tech Stack
+## 🧰 Technologies
 
-### Frontend
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+**Frontend & Mobile**
 
-### Backend
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-### Platforms & Infrastructure
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
-![Render](https://img.shields.io/badge/Render-430098?style=for-the-badge&logo=render&logoColor=white)
-![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+**Backend & Data**
 
----
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
-## 📊 GitHub Analytics
+**Tools & Delivery**
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=trevorcohen16&show_icons=true&theme=tokyonight" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=trevorcohen16&theme=tokyonight" height="165"/>
-</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=trevorcohen16&layout=compact&theme=tokyonight" height="150"/>
-</p>
+## 🚀 Selected Public Projects
 
----
+These are examples of work available publicly on my GitHub. See my repositories for more.
 
-## 🌍 Let's Connect
+### [BrailleEase](https://github.com/Trevorcohen16/BrailleEase)
+A Flask and machine-learning project exploring two-way conversion between English text and Braille, including recognition of Braille from images.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/trevor-cohen-526462343">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:mutemacohen@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.instagram.com/trevor_cohen_">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-</p>
+**Focus:** Python · Flask · CNN · Computer Vision · Accessibility
 
----
+### [SMS Management System](https://github.com/Trevorcohen16/SMS-Management-System-)
+A Flask-based SMS management dashboard designed for monitoring SMS activity and working with compatible GSM modems.
 
-### 💡 Philosophy
+**Focus:** Python · Flask · Serial Communication · Dashboard Development
 
-> "Great software is built at the intersection of clarity, performance, and user experience."
+## 📈 GitHub Activity
 
----
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Trevorcohen16&show_icons=true&hide_border=true&rank_icon=github" alt="Trevor's GitHub statistics">
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Trevorcohen16&hide_border=true" alt="GitHub contribution streak">
+</div>
 
-⭐ Open to collaboration on impactful projects.
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Trevorcohen16&layout=compact&hide_border=true&langs_count=8" alt="Most used programming languages">
+</div>
 
+## 🤝 Collaboration
+
+I'm interested in connecting with developers, learning from the open-source community, and collaborating on useful software projects.
+
+If something here interests you, feel free to explore a repository, open an issue, or reach out.
+
+<div align="center">
+
+**Thanks for stopping by!** ⭐
+
+</div>
