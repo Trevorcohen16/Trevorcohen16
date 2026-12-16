@@ -90,18 +90,6 @@ RoomCompanion is a web platform for discovering accommodation and connecting gue
 
 **Live website:** https://room-companion.com
 
-### [BrailleEase](https://github.com/Trevorcohen16/BrailleEase)
-
-An accessibility-focused application for converting English text into Braille and recognizing Braille from images using machine-learning and computer-vision techniques.
-
-**Technologies:** Python, Flask, CNN, Computer Vision
-
-### [SMS Management System](https://github.com/Trevorcohen16/SMS-Management-System-)
-
-A Flask-based SMS management dashboard designed to monitor SMS activity and interact with compatible GSM modems.
-
-**Technologies:** Python, Flask, Serial Communication
-
 More projects are available in my [public repositories](https://github.com/Trevorcohen16?tab=repositories).
 
 ## GitHub Statistics
