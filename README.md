@@ -61,7 +61,34 @@ I am a software developer focused on building useful, maintainable applications 
   <img src="https://img.shields.io/badge/Netlify-1D4ED8?style=flat-square&logo=netlify&logoColor=white" alt="Netlify">
 </p>
 
-## Selected Public Projects
+## Featured Projects
+
+### [DataShield](https://github.com/Trevorcohen16/DataShield)
+
+An open-source privacy firewall designed to detect and protect sensitive information before it reaches AI applications and external services. It includes a FastAPI-based inspection and anonymization API, extensible recognizers, and an early Python SDK.
+
+**Focus:** Data privacy, PII detection, secret recognition, anonymization, API security  
+**Status:** Early development — not production-ready.
+
+### [ProcuraOS](https://github.com/Trevorcohen16/procuraos)
+
+An open-source, API-first procurement management platform intended to bring suppliers, purchase requests, approvals, budgets, sourcing, and purchase orders into one auditable system. Its architecture is designed around a Go backend and PostgreSQL, with a modular-monolith approach.
+
+**Focus:** Enterprise procurement, workflow automation, financial controls, auditability  
+**Status:** Early development.
+
+### [Netcore](https://github.com/Trevorcohen16/Netcore)
+
+An open-source network operations and intelligence platform for ISPs, WISPs, MSPs, and organizations managing distributed infrastructure. It is being built to bring device and site inventory, network health visibility, diagnostics, and incident workflows into one operator-focused platform.
+
+**Focus:** Network operations, infrastructure inventory, monitoring, diagnostics, incident management  
+**Status:** Early development — live telemetry and production hardening are still in progress.
+
+### RoomCompanion — Live Product
+
+RoomCompanion is a web platform for discovering accommodation and connecting guests with hosts. It brings property discovery, booking workflows, host tools, and an AI-powered assistant together in one experience.
+
+**Live website:** https://room-companion.com
 
 ### [BrailleEase](https://github.com/Trevorcohen16/BrailleEase)
 
