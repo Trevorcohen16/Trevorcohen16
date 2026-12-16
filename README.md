@@ -76,10 +76,10 @@ I am a software developer focused on building useful, maintainable applications 
 
 <p>
   <img src="https://img.shields.io/badge/Open_Source-1D4ED8?style=flat-square&logo=github&logoColor=white" alt="Open Source">
-  <img src="https://img.shields.io/badge/Privacy_Engineering-2563EB?style=flat-square&logo= shield&logoColor=white" alt="Privacy Engineering">
+  <img src="https://img.shields.io/badge/Privacy_Engineering-2563EB?style=flat-square&logo=privacypass&logoColor=white" alt="Privacy Engineering">
   <img src="https://img.shields.io/badge/Network_Operations-1E40AF?style=flat-square&logo=cisco&logoColor=white" alt="Network Operations">
-  <img src="https://img.shields.io/badge/Enterprise_Workflows-1D4ED8?style=flat-square&logo=workflow&logoColor=white" alt="Enterprise Workflows">
-  <img src="https://img.shields.io/badge/API_Design-2563EB?style=flat-square&logo= fastapi&logoColor=white" alt="API Design">
+  <img src="https://img.shields.io/badge/Enterprise_Workflows-1D4ED8?style=flat-square&logo=githubactions&logoColor=white" alt="Enterprise Workflows">
+  <img src="https://img.shields.io/badge/API_Design-2563EB?style=flat-square&logo=postman&logoColor=white" alt="API Design">
 </p>
 
 ## Featured Projects
