@@ -61,6 +61,27 @@ I am a software developer focused on building useful, maintainable applications 
   <img src="https://img.shields.io/badge/Netlify-1D4ED8?style=flat-square&logo=netlify&logoColor=white" alt="Netlify">
 </p>
 
+### Backend, Infrastructure and APIs
+
+<p>
+  <img src="https://img.shields.io/badge/Go-2563EB?style=flat-square&logo=go&logoColor=white" alt="Go">
+  <img src="https://img.shields.io/badge/Docker-1D4ED8?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Redis-1E40AF?style=flat-square&logo=redis&logoColor=white" alt="Redis">
+  <img src="https://img.shields.io/badge/OpenAPI-2563EB?style=flat-square&logo=openapiinitiative&logoColor=white" alt="OpenAPI">
+  <img src="https://img.shields.io/badge/SQLC-1D4ED8?style=flat-square&logo=postgresql&logoColor=white" alt="SQLC">
+  <img src="https://img.shields.io/badge/REST_APIs-1E3A8A?style=flat-square&logo=fastapi&logoColor=white" alt="REST APIs">
+</p>
+
+### Engineering Focus
+
+<p>
+  <img src="https://img.shields.io/badge/Open_Source-1D4ED8?style=flat-square&logo=github&logoColor=white" alt="Open Source">
+  <img src="https://img.shields.io/badge/Privacy_Engineering-2563EB?style=flat-square&logo= shield&logoColor=white" alt="Privacy Engineering">
+  <img src="https://img.shields.io/badge/Network_Operations-1E40AF?style=flat-square&logo=cisco&logoColor=white" alt="Network Operations">
+  <img src="https://img.shields.io/badge/Enterprise_Workflows-1D4ED8?style=flat-square&logo=workflow&logoColor=white" alt="Enterprise Workflows">
+  <img src="https://img.shields.io/badge/API_Design-2563EB?style=flat-square&logo= fastapi&logoColor=white" alt="API Design">
+</p>
+
 ## Featured Projects
 
 ### [DataShield](https://github.com/Trevorcohen16/DataShield)
@@ -91,6 +112,12 @@ RoomCompanion is a web platform for discovering accommodation and connecting gue
 **Live website:** https://room-companion.com
 
 More projects are available in my [public repositories](https://github.com/Trevorcohen16?tab=repositories).
+
+## GitHub Achievements
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Trevorcohen16&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="GitHub achievement trophies">
+</div>
 
 ## GitHub Statistics
 
